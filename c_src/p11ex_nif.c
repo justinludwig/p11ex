@@ -1812,6 +1812,10 @@ static ERL_NIF_TERM set_mechanism_parameters_from_term(ErlNifEnv* env,
     }
 
     case CKM_AES_OFB:
+    case CKM_AES_CFB1:
+    case CKM_AES_CFB8:
+    case CKM_AES_CFB64:
+    case CKM_AES_CFB128:
     case CKM_AES_CBC: {
       ErlNifBinary iv_binary;
       ERL_NIF_TERM iv_term;
